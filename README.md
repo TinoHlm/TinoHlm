@@ -4,9 +4,7 @@
 </div>
 
 <div align="center">
-  <a href="https://github.com/TinoHlm">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=4ADE80&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Tino+%F0%9F%91%8B;Learning+Fullstack+Development;HTML+%E2%80%A2+CSS+%E2%80%A2+JavaScript;Building+something+new+every+day" alt="Typing SVG" />
-  </a>
+  <a href="https://github.com/TinoHlm"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=4ADE80&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Tino+%F0%9F%91%8B;Learning+Fullstack+Development;HTML+%E2%80%A2+CSS+%E2%80%A2+JavaScript;Building+something+new+every+day" alt="Typing SVG" /></a>
 </div>
 
 <br/>
@@ -27,18 +25,20 @@
 ```javascript
 const tino = {
   role:       "Future Fullstack Developer",
-  learning:   ["HTML", "CSS", "JavaScript"],
+  skills:     ["HTML", "CSS"],
+  learning:   "JavaScript",
   nextUp:     ["TypeScript", "React", "Node.js"],
   currently:  "Building small projects to learn something new every day",
   motto:      "Consistency beats intensity 🔥",
-  contact:    "Always happy to connect – feel free to reach out!",
+  contact:    "Always happy to connect, feel free to reach out!",
 };
 ```
 
 - 🌱 I'm on my way to becoming a **Fullstack Developer**
-- 📚 Currently learning **HTML, CSS & JavaScript**
+- ✅ Comfortable with **HTML & CSS**
+- 📚 Currently learning **JavaScript**
 - 🚀 Building small projects to level up step by step
-- 💬 Feel free to reach out – I'm always happy to connect!
+- 💬 Feel free to reach out, I am always happy to connect!
 
 <br/>
 
@@ -78,12 +78,8 @@ const tino = {
 ## 🚀 Featured Projects
 
 <div align="center">
-  <a href="https://github.com/TinoHlm/DA-Pokedex">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TinoHlm&repo=DA-Pokedex&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=4ade80&icon_color=4ade80&text_color=c9d1d9" alt="DA-Pokedex" />
-  </a>
-  <a href="https://github.com/TinoHlm/BestellApp_Website">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TinoHlm&repo=BestellApp_Website&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=4ade80&icon_color=4ade80&text_color=c9d1d9" alt="BestellApp_Website" />
-  </a>
+  <a href="https://github.com/TinoHlm/DA-Pokedex"><img src="https://github-readme-stats.vercel.app/api/pin/?username=TinoHlm&repo=DA-Pokedex&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=4ade80&icon_color=4ade80&text_color=c9d1d9" alt="DA-Pokedex" /></a>
+  <a href="https://github.com/TinoHlm/BestellApp_Website"><img src="https://github-readme-stats.vercel.app/api/pin/?username=TinoHlm&repo=BestellApp_Website&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=4ade80&icon_color=4ade80&text_color=c9d1d9" alt="BestellApp_Website" /></a>
 </div>
 
 <br/>
@@ -100,9 +96,7 @@ const tino = {
 
 <div align="center">
 
-  [![GitHub](https://img.shields.io/badge/GitHub-TinoHlm-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TinoHlm)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-  [![Email](https://img.shields.io/badge/Email-Say%20hi-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
 
   <br/>
 
